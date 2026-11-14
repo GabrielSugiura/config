@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+
+# ============================================
+# Wofi - Favoritos (ordem fixa)
+# ============================================
+
+# Lista na ordem que você quiser
+apps=(
+  "Waterfox"
+  "Arquivos"
+  "Discord"
+  "Spotify"
+  "Obsidian" # Corrigido o erro de digitação ("Obisidian")
+  "Temas"
+)
+
+# Mapeamento nome → comando
+declare -A cmd=(
+  ["Waterfox"]="waterfox"
+  ["Arquivos"]="thunar"
+  ["Discord"]="discord"
+  ["Spotify"]="spotify"
+  ["Obsidian"]="obsidian"
+  ["Temas"]="nwg-look"
+)
+
+declare -A icon=(
+  ["Waterfox"]="waterfox"
+  ["Arquivos"]="org.xfce.thunar"   # alternativamente: "system-file-manager" ou "folder"
+  ["Discord"]="discord"
+  ["Spotify"]="spotify"
+  ["Obsidian"]="obsidian"
+  ["Temas"]="nwg-look"             # alternativamente: "preferences-desktop-theme"
+)
+
+# Mostra o menu
+choice=$(for app in "${apps[@]}"; do
+  printf "img:%s:text:%s\n" "${icon[$app]}" "$app"
+done | wofi \
+  --dmenu \
+  --prompt "❯" \
+  --allow-images \
+  -D image_size=32 \
+  -D dmenu-parse_action=true \
+  --width 720 \
+  --height 450 \
+  --style ~/.config/wofi/style.css \
+  --conf ~/.config/wofi/config \
+  --cache-file /dev/null)
+
+# Executa o app escolhido
+[[ -n "$choice" ]] && eval "${cmd[$choice]}" &

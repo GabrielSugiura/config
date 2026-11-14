@@ -13,7 +13,7 @@ folder contents to your own ~/.config folder.
 
 ### Batlle of the Heroes:
 
-![Low Fire](screenshots/battle-of-the-heroes.png)
+![Battle of the Heroes](screenshots/battle-of-the-heroes.png)
 
 ### Nord:
 
@@ -29,6 +29,10 @@ folder contents to your own ~/.config folder.
 
 ### Red Bull
 ![Red Bull](screenshots/red-bull.png)
+
+### Petronas
+
+![Petronas](screenshots/petronas.png)
 
 ### Jade:
 
