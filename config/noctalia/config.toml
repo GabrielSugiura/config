@@ -1,0 +1,3 @@
+[bar]
+background_opacity = 1.0          # 1.0 = totalmente opaco
+compositor_blur    = false        # desliga o blur do compositor na barra
