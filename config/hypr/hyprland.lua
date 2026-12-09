@@ -88,16 +88,16 @@ hl.config({
 
         col = {
             -- Color alternatives:
-            -- low fire:          colors = {"rgba(EF670Eff)"}
-            -- vaporwave:         colors = {"rgba(FF82CEff)"}
-            -- synthwave:         colors = {"rgba(5549abff)"}
-            -- salvation:         colors = {"rgba(ecc450ff)"} 
-            -- grace:             colors = {"rgba(d80401ff)"}
-            -- nord               colors = {"rgba(88C0D0ff)"}   
-            -- red bull           colors = {"rgba(FA0005ff)"}
-            -- petronas           colors = {"rgba(67E4D9ff)"}
-            -- jade               colors = {"rgba(037A5Fff)"}  
-            active_border   = {colors = {"rgba(67E4D9ff)"}},
+            -- battle of the heroes: colors = {"rgba(F04432ff)"}
+            -- vaporwave:            colors = {"rgba(FF82CEff)"}
+            -- synthwave:            colors = {"rgba(5549abff)"}
+            -- salvation:            colors = {"rgba(ecc450ff)"} 
+            -- grace:                colors = {"rgba(d80401ff)"}
+            -- nord                  colors = {"rgba(88C0D0ff)"}   
+            -- red bull              colors = {"rgba(FA0005ff)"}
+            -- petronas              colors = {"rgba(67E4D9ff)"}
+            -- jade                  colors = {"rgba(037A5Fff)"}  
+            active_border   = {colors = {"rgba(F04432ff)"}},
             inactive_border = "rgba(aaaaaaff)",
         },
 
