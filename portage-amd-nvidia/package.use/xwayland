@@ -1,0 +1,10 @@
+media-libs/libepoxy X
+media-libs/libglvnd X
+media-libs/mesa X
+media-libs/vulkan-loader X
+x11-libs/cairo X
+x11-libs/gtk+ X
+sys-apps/dbus X
+
+#required by media-libs/filmcraft
+x11-libs/libxkbcommon X

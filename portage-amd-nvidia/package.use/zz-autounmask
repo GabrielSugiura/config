@@ -3,14 +3,17 @@
 # required by sys-kernel/linux-firmware-20260519::gentoo
 # required by sys-kernel/linux-firmware (argument)
 >=sys-kernel/installkernel-68 dracut
+
 # required by gui-apps/noctalia-qs-0.0.12::guru[crash-handler]
 # required by gui-apps/noctalia-4.7.7::guru
 # required by noctalia (argument)
 >=dev-cpp/cpptrace-1.0.4-r1 unwind
+
 # required by dev-libs/libayatana-appindicator-0.5.94::gentoo
 # required by media-sound/spotify-1.2.92::gentoo
 # required by spotify (argument)
 >=dev-libs/libdbusmenu-16.04.0-r4 gtk3
+
 # required by x11-libs/cairo-1.18.4-r1::gentoo
 # required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
 # required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
@@ -18,258 +21,8 @@
 # required by @selected
 # required by @world (argument)
 >=media-libs/fontconfig-2.17.1 abi_x86_32
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=sys-libs/libudev-compat-186-r1 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libdrm-2.4.131 abi_x86_32
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/libpulse-17.0 abi_x86_32
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[vulkan]
-# required by steam-launcher (argument)
->=media-libs/vulkan-loader-1.4.341.0 abi_x86_32
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-drivers/nvidia-drivers-595.84 abi_x86_32
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia,vulkan]
-# required by steam-launcher (argument)
->=media-libs/vulkan-layers-1.4.341.0 abi_x86_32
-# required by dev-util/glslang-1.4.341.0::gentoo
-# required by media-libs/mesa-26.0.7::gentoo[vulkan]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=dev-util/spirv-tools-1.4.341.0 abi_x86_32
-# required by media-libs/vulkan-layers-1.4.341.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia,vulkan]
-# required by steam-launcher (argument)
->=dev-util/glslang-1.4.341.0 abi_x86_32
-# required by media-libs/vulkan-layers-1.4.341.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia,vulkan]
-# required by steam-launcher (argument)
->=dev-util/vulkan-utility-libraries-1.4.341.0 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[wayland]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=dev-libs/wayland-1.24.0 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libX11-1.8.13 abi_x86_32
-# required by media-libs/vulkan-layers-1.4.341.0::gentoo[X]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia,vulkan]
-# required by steam-launcher (argument)
->=x11-libs/libXrandr-1.5.5 abi_x86_32
-# required by x11-libs/cairo-1.18.4-r1::gentoo[X]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=x11-libs/libXext-1.3.7 abi_x86_32
-# required by x11-libs/libXrandr-1.5.5::gentoo
-# required by media-libs/vulkan-loader-1.4.341.0::gentoo[X]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[vulkan]
-# required by steam-launcher (argument)
->=x11-libs/libXrender-0.9.12 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libxcb-1.17.0 abi_x86_32
-# required by x11-libs/libxcb-1.17.0::gentoo
-# required by x11-libs/cairo-1.18.4-r1::gentoo[X]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=x11-libs/libXau-1.0.12 abi_x86_32
-# required by x11-libs/libxcb-1.17.0::gentoo
-# required by x11-libs/cairo-1.18.4-r1::gentoo[X]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=x11-libs/libXdmcp-1.1.5 abi_x86_32
-# required by llvm-core/llvm-22.1.8::gentoo[libffi]
-# required by media-libs/mesa-26.0.7::gentoo[llvm,llvm_slot_22]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=dev-libs/libffi-3.5.2 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=media-libs/libglvnd-1.7.0 abi_x86_32
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=gui-libs/egl-gbm-1.1.3 abi_x86_32
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=gui-libs/egl-wayland-1.1.21 abi_x86_32
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=gui-libs/egl-wayland2-1.0.1 abi_x86_32
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[X,wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=gui-libs/egl-x11-1.0.5 abi_x86_32
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=media-libs/mesa-26.0.7 abi_x86_32
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by x11-libs/cairo-1.18.4-r1::gentoo
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by app-misc/nwg-look-1.0.6::guru
-# required by @selected
-# required by @world (argument)
->=dev-libs/expat-2.8.1 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[llvm,llvm_slot_22]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=llvm-core/llvm-22.1.8 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[vulkan]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=media-libs/libdisplay-info-0.3.0 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libxshmfence-1.3.3 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libXxf86vm-1.1.7 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/libXfixes-6.0.2 abi_x86_32
-# required by media-libs/mesa-26.0.7::gentoo[X]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=x11-libs/xcb-util-keysyms-0.4.1 abi_x86_32
-# required by llvm-core/llvm-22.1.8::gentoo[zstd]
-# required by media-libs/mesa-26.0.7::gentoo[llvm,llvm_slot_22]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=app-arch/zstd-1.5.7-r1 abi_x86_32
-# required by llvm-core/llvm-22.1.8::gentoo[xml]
-# required by media-libs/mesa-26.0.7::gentoo[llvm,llvm_slot_22]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=dev-libs/libxml2-2.15.3 abi_x86_32
-# required by dev-libs/libxml2-2.15.3::gentoo[icu]
-# required by llvm-core/llvm-22.1.8::gentoo[xml]
-# required by media-libs/mesa-26.0.7::gentoo[llvm,llvm_slot_22]
-# required by gui-libs/egl-gbm-1.1.3::gentoo
-# required by x11-drivers/nvidia-drivers-595.84::gentoo[wayland]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[video_cards_nvidia]
-# required by steam-launcher (argument)
->=dev-libs/icu-78.3 abi_x86_32
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/libsndfile-1.2.2-r2 abi_x86_32
-# required by media-libs/libpulse-17.0::gentoo[asyncns]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=net-libs/libasyncns-0.8-r4 abi_x86_32
-# required by media-libs/libpulse-17.0::gentoo[dbus]
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=sys-apps/dbus-1.16.2 abi_x86_32
-# required by x11-libs/cairo-1.18.4-r1::gentoo[glib]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=dev-libs/glib-2.84.4-r5 abi_x86_32
-# required by dev-libs/glib-2.84.4-r5::gentoo
-# required by x11-libs/cairo-1.18.4-r1::gentoo[glib]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=dev-libs/libpcre2-10.47 abi_x86_32
-# required by dev-libs/glib-2.84.4-r5::gentoo
-# required by x11-libs/cairo-1.18.4-r1::gentoo[glib]
-# required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
-# required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
-# required by media-libs/fontconfig-2.17.1::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
-# required by steam-launcher (argument)
->=sys-apps/util-linux-2.41.4-r1 abi_x86_32
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/flac-1.5.0 abi_x86_32
-# required by media-libs/libvorbis-1.3.7-r2::gentoo
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/libogg-1.3.6 abi_x86_32
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/libvorbis-1.3.7-r2 abi_x86_32
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-libs/opus-1.5.2 abi_x86_32
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-sound/lame-3.100-r3 abi_x86_32
-# required by media-libs/libsndfile-1.2.2-r2::gentoo[-minimal]
-# required by media-libs/libpulse-17.0::gentoo
-# required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay[pulseaudio]
-# required by steam-launcher (argument)
->=media-sound/mpg123-base-1.33.3 abi_x86_32
+
+
 # required by media-libs/harfbuzz-12.3.2::gentoo[truetype]
 # required by app-misc/nwg-look-1.0.6::guru
 # required by @selected
@@ -302,6 +55,7 @@
 # required by games-util/steam-launcher-1.0.0.85-r3::steam-overlay
 # required by steam-launcher (argument)
 >=x11-libs/cairo-1.18.4-r1 abi_x86_32
+
 # required by media-libs/harfbuzz-12.3.2::gentoo[graphite]
 # required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
 # required by x11-libs/cairo-1.18.4-r1::gentoo
@@ -310,6 +64,7 @@
 # required by @selected
 # required by @world (argument)
 >=media-gfx/graphite2-1.3.14_p20210810-r5 abi_x86_32
+
 # required by x11-libs/cairo-1.18.4-r1::gentoo
 # required by media-libs/harfbuzz-12.3.2::gentoo[cairo]
 # required by media-libs/freetype-2.14.3::gentoo[harfbuzz]
@@ -391,6 +146,8 @@
 # required by x11-base/xorg-server-21.1.23::gentoo[xorg]
 # required by x11-drivers/xf86-input-libinput-1.5.0::gentoo
 >=x11-libs/libdrm-2.4.131 video_cards_radeon
+
+
 # required by games-util/ProtonUp-Qt-2.13.0::guru
 # required by games-util/ProtonUp-Qt (argument)
 >=dev-python/pyaml-26.2.1 python_targets_python3_13
@@ -669,3 +426,8 @@
 # required by games-util/ProtonUp-Qt-2.13.0::guru
 # required by games-util/ProtonUp-Qt (argument)
 >=dev-python/cython-3.2.4 python_targets_python3_13
+
+# required by dev-python/wxpython-4.2.5::gentoo[-test]
+# required by sys-boot/woeusb-ng-0.2.12-r1::gentoo[python_single_target_python3_14,gui]
+# required by woeusb-ng (argument)
+>=x11-libs/wxGTK-3.2.8.1-r2 X gstreamer

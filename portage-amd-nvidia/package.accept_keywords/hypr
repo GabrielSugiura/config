@@ -24,4 +24,6 @@ dev-cpp/sdbus-c++ ~amd64
 
 gui-apps/hyprshot ~amd64
 
+dev-libs/wayland ~amd64
 dev-libs/wayland-protocols ~amd64
+dev-util/wayland-scanner ~amd64
