@@ -31,7 +31,7 @@ emerge dev-lang/rust app-editors/helix app-shells/fish
 emerge display-manager-init tuigreet power-profiles-daemon
 rc-update add display-manager
 rc-update add power-profiles-daemon
-emerge gui-apps/wofi app-misc/ranger app-misc/nwg-look fastfetch discord spotify mupdf foot brightnessctl
+emerge gui-apps/wofi app-misc/ranger app-misc/nwg-look fastfetch discord spotify mupdf foot brightnessctl htop
 emerge media-fonts/noto media-fonts/noto-cjk media-fonts/noto-emoji
 
 echo "Post Install Finished!"
