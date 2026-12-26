@@ -23,7 +23,7 @@ emaint sync -r hyproverlay
 emaint sync -r steam-overlay
 
 emerge xdg-desktop-portal-hyprland xdg-desktop-portal-gtk
-emerge gui-wm/hyprland
+emerge gui-wm/hyprland gui-apps/noctalia
 emerge waterfox-bin thunar thunar-volman tumbler ffmpegthumbnailer
 emerge gentoolkit eclean-kernel zstandard
 emerge dev-lang/gnucobol
