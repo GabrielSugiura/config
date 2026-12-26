@@ -12,11 +12,19 @@ else
   exit 1
 fi
 
-mv etc/90-grub /etc/kernel/postinst.d
+emerge eselect-repository
+
+eselect repository enable guru
+eselect repository enable hyproverlay
+eselect repository enable steam-overlay
+
+emaint sync -r guru
+emaint sync -r hyproverlay
+emaint sync -r steam-overlay
 
 emerge xdg-desktop-portal-hyprland xdg-desktop-portal-gtk
 emerge waterfox-bin thunar thunar-volman tumbler ffmpegthumbnailer
-emerge gentoolkit eclean-kernel zstandard eselect-repository
+emerge gentoolkit eclean-kernel zstandard 
 emerge dev-lang/rust dev-lang/gnucobol app-editors/helix app-shells/fish
 emerge display-manager-init tuigreet power-profiles-daemon
 rc-update add display-manager
