@@ -42,8 +42,7 @@ else
   exit 1
 fi
 
-mkdir /home/gabriel/Imagens /home/gabriel/.config
-mv Wallpapers /home/gabriel/Imagens
+mkdir /home/gabriel/.config
 mv config/* /home/gabriel/.config
 
 chown -R gabriel:gabriel /home/gabriel
