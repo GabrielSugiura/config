@@ -24,8 +24,9 @@ emaint sync -r steam-overlay
 
 emerge xdg-desktop-portal-hyprland xdg-desktop-portal-gtk
 emerge waterfox-bin thunar thunar-volman tumbler ffmpegthumbnailer
-emerge gentoolkit eclean-kernel zstandard 
-emerge dev-lang/rust dev-lang/gnucobol app-editors/helix app-shells/fish
+emerge gentoolkit eclean-kernel zstandard
+emerge dev-lang/gnucobol
+emerge dev-lang/rust app-editors/helix app-shells/fish
 emerge display-manager-init tuigreet power-profiles-daemon
 rc-update add display-manager
 rc-update add power-profiles-daemon
