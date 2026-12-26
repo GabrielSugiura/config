@@ -32,7 +32,8 @@ emerge display-manager-init tuigreet power-profiles-daemon
 rc-update add display-manager
 rc-update add power-profiles-daemon
 emerge gui-apps/wofi app-misc/ranger app-misc/nwg-look fastfetch discord spotify mupdf foot brightnessctl htop
-emerge media-fonts/noto media-fonts/noto-cjk media-fonts/noto-emoji
+emerge media-fonts/noto media-fonts/noto-cjk media-fonts/noto-emoji media-fonts/liberation-fonts
+emerge x11-drivers/nvidia-drivers && echo "modules="nvidia nvidia_modeset nvidia_drm nvidia_uvm"" >> /etc/conf.d/modules
 
 echo "Post Install Finished!"
 echo "---------------------------------------"
