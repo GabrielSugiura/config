@@ -19,6 +19,7 @@ if (( EUID == 0 )); then
   echo "Executing as root"
   echo "Copying Grub post kernel install configuration to /etc"
   mkdir /etc/kernel/postinst.d
+  mv etc/90-grub /etc/kernel/postinst.d
   mv etc/display-manager /etc/conf.d
   mv etc/* /etc
   useradd -m -G users,wheel,audio,video -s /bin/bash gabriel
