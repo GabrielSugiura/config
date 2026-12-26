@@ -29,7 +29,7 @@ emerge dev-lang/rust dev-lang/gnucobol app-editors/helix app-shells/fish
 emerge display-manager-init tuigreet power-profiles-daemon
 rc-update add display-manager
 rc-update add power-profiles-daemon
-emerge gui-apps/wofi app-misc/ranger discord spotify mupdf foot brightnessclt
+emerge gui-apps/wofi app-misc/ranger discord spotify mupdf foot brightnessctl
 
 echo "Post Install Finished!"
 echo "---------------------------------------"
